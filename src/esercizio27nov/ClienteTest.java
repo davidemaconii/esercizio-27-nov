@@ -9,7 +9,7 @@ public class ClienteTest {
 
 		mioCliente.clienteID = 20167;
 		mioCliente.clienteNuovo = true;
-		mioCliente.totaleAcquisti = 39.50;
+		mioCliente.totaleAcquisti = 0;
 		
 		mioCliente.displayInfoCliente();
 	}
